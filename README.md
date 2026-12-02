@@ -9,7 +9,9 @@
   <a href="https://github.com/zhangpelf"><img src="https://img.shields.io/badge/GitHub-zhangpelf-181717?style=flat&logo=github" alt="GitHub"></a>
   <img src="https://img.shields.io/badge/Focus-Business%20Analytics%20%7C%20Agent%20Engineering-blue?style=flat" alt="Focus">
   <img src="https://img.shields.io/badge/Stack-Python%20%7C%20SQL%20%7C%20LangGraph-brightgreen?style=flat" alt="Stack">
-  <img src="https://img.shields.io/badge/Open%20Source-Wiki%20Compiler%20(46%E2%98%85)-orange?style=flat" alt="Stars">
+  <a href="https://github.com/zhangpelf/wiki-compiler"><img src="https://img.shields.io/badge/Open%20Source-Wiki%20Compiler%20(46%E2%98%85)-orange?style=flat" alt="Stars"></a>
+  <a href="https://skillhub.cn/user/user_7e6ec712"><img src="https://img.shields.io/badge/SkillHub-474%2B%20Downloads-ff6b35?style=flat" alt="SkillHub Downloads"></a>
+  <a href="https://skillhub.cn/user/user_7e6ec712"><img src="https://img.shields.io/badge/TRACE%20Eval-4.5%2F5.0%20Avg-brightgreen?style=flat" alt="TRACE Score"></a>
 </p>
 
 ---
@@ -101,6 +103,18 @@ graph TD
 
 ---
 
+
+---
+
+### ⚡ 社区高下载效率与学习 Skills（[SkillHub 主页 · 474+ 次安装](https://skillhub.cn/user/user_7e6ec712)）
+
+| Skill 项目 | 社区数据 | 核心能力与开源地址 |
+| :--- | :--- | :--- |
+| **[video-transcribe](https://github.com/zhangpelf/video-transcribe)** | **178+ 下载** · TRACE **4.5/5.0** | Whisper 本地/API 转录 + 正则确定性清洗 + 带时间戳可检索 HTML 学习站（支持 B站/YouTube/微信视频号） · [SkillHub 安装](https://skillhub.cn/skills/user_7e6ec712/video-transcribe) |
+| **[prd-writer-skill](https://github.com/zhangpelf/prd-writer-skill)** | **67+ 下载** · TRACE **4.7/5.0** | 七大章节标准 PRD 自动生成与迭代合并，支持飞书/企微/钉钉/n8n 归档 · [SkillHub 安装](https://skillhub.cn/skills/user_7e6ec712/prd-writer-skill) |
+| **[eli5-tujie](https://github.com/zhangpelf/eli5-tujie)** | **60+ 下载** · TRACE **4.4/5.0** | 先立类比锚点再用「大图少字 + 内联 SVG」输出零依赖单文件 HTML 科普页 · [SkillHub 安装](https://skillhub.cn/skills/user_7e6ec712/eli5-tujie) |
+| **[cuoti-jiangji](https://github.com/zhangpelf/cuoti-jiangji)** | TRACE **4.8/5.0（最高分）** | 公考/行测言语理解错题复盘神器：七类题型标准动作 + 八类高频陷阱词典 · [SkillHub 安装](https://skillhub.cn/skills/user_7e6ec712/cuoti-jiangji) |
+
 ## 🛠️ 技能栈与工具箱 (Skills & Tooling)
 
 - **商业与策略分析**：业务转化漏斗拆解 · 供需动态定价 · 量利平衡归因 · 财务尽调与估值建模 (DCF / 可比公司) · 招商落地评估
@@ -115,4 +129,4 @@ graph TD
   - 南京理工大学 · 产业经济学 硕士 (2024 - 2027)
   - 山东工商学院 · 金融学 学士 (含保险学) (2019 - 2023)
 - **求职方向**：经营分析 (BA) / 商业策略 / 产业投资与投研 / AI Agent 应用工程
-- **主页与作品集**：[https://github.com/zhangpelf](https://github.com/zhangpelf)
+- **主页与作品集**：[GitHub (@zhangpelf)](https://github.com/zhangpelf) · [SkillHub 开发者主页 (474+ Downloads)](https://skillhub.cn/user/user_7e6ec712)
